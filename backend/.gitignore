@@ -1,0 +1,28 @@
+
+# Python virtual environment
+venv/
+backend/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment and passwords
+.env
+.env.*
+!.env.example
+
+# Model file
+backend/yolov8n.pt
+
+# Video files
+*.mp4
+
+# Node modules
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+
+# Editor files
+.vscode/

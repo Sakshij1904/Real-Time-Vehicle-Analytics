@@ -1,0 +1,10 @@
+torch
+torchvision
+ultralytics
+opencv-python
+numpy
+flask
+flask-cors
+psycopg2-binary
+requests
+python-dotenv

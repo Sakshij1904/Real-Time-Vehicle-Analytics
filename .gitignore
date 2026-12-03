@@ -1,0 +1,12 @@
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+backend/yolov8n.pt
+*.mp4
+frontend/node_modules/
+frontend/dist/
+.vscode/
